@@ -1,0 +1,3 @@
+* Corrected memcmp() by including the original buffer sizes in
+  the computation.
+* Disable Android backup.
