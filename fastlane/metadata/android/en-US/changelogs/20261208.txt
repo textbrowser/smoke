@@ -1,1 +1,2 @@
 * Corrected version information in Smoke/app/build.gradle.
+* Gradle 8.14.8.
